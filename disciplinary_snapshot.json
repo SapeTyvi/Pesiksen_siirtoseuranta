@@ -1,5 +1,21 @@
 [
   {
+    "key": "147318|9400|Varoitus (1 p.)",
+    "date": "2026-09-26T14:45:00+03:00",
+    "series": "Naisten Superpesis",
+    "home": "Jussittaret, Seinäjoki",
+    "away": "Manse PP, Tampere",
+    "target_name": "Saaga-Angelia Raudasoja",
+    "target_type": "player",
+    "target_team": "Manse PP, Tampere",
+    "type_name": "Varoitus (1 p.)",
+    "reason": "pompusta lyöminen",
+    "when_happened": "2. jakso 2A",
+    "has_decision": false,
+    "processing_started": false,
+    "processing_ended": false
+  },
+  {
     "key": "147291|2229|Varoitus (1 p.)",
     "date": "2026-09-19T15:00:00+03:00",
     "series": "Tyttöjen Superpesis",
