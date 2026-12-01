@@ -26,6 +26,18 @@
   {
     "table": 0,
     "date": "30.11.2026",
+    "player": "Juurakko Onni",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Nurmon Jymy",
+    "to_club": "Alajärven Ankkuritpesis",
+    "leagues": "Miesten Ykköspesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "30.11.2026",
     "player": "Kettunen Konsta",
     "status": "Odottaa hyväksyntää",
     "type": "Täyssiirto",
@@ -49,6 +61,18 @@
   },
   {
     "table": 0,
+    "date": "30.11.2026",
+    "player": "Lassila Jami",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Ulvilan Pesä-Veikot",
+    "to_club": "Alajärven Ankkuritpesis",
+    "leagues": "Miesten Ykköspesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
     "date": "27.11.2026",
     "player": "Lehto Eetu",
     "status": "Hyväksytty",
@@ -56,6 +80,18 @@
     "from_club": "Koskenkorvan Urheilijat",
     "to_club": "Hyvinkään Tahko",
     "leagues": "Miesten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "30.11.2026",
+    "player": "Mikkolanaho Sami",
+    "status": "Hyväksytty",
+    "type": "Täyssiirto",
+    "from_club": "Kannuksen Ura",
+    "to_club": "Alajärven Ankkuritpesis",
+    "leagues": "Miesten Ykköspesis",
     "lisatiedot": "",
     "details": ""
   },
@@ -87,7 +123,7 @@
     "table": 0,
     "date": "30.11.2026",
     "player": "Pihlajamaa Ellistiina",
-    "status": "Odottaa hyväksyntää",
+    "status": "Hyväksytty",
     "type": "Täyssiirto",
     "from_club": "Haapajärven Pesä-Kiilat",
     "to_club": "Viinijärven Urheilijat",
@@ -122,8 +158,20 @@
   {
     "table": 0,
     "date": "30.11.2026",
-    "player": "Rinkinen Tiia",
+    "player": "Riihimäki Joonas",
     "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Koskenkorvan Urheilijat",
+    "to_club": "Alajärven Ankkuritpesis",
+    "leagues": "Miesten Ykköspesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "30.11.2026",
+    "player": "Rinkinen Tiia",
+    "status": "Hyväksytty",
     "type": "Täyssiirto",
     "from_club": "Ikaalisten Tarmo",
     "to_club": "Viinijärven Urheilijat",
@@ -152,6 +200,18 @@
     "from_club": "Puna-Mustat, Helsinki",
     "to_club": "Pattijoen Urheilijat, Raahe",
     "leagues": "Miesten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "30.11.2026",
+    "player": "Yli-Sikkilä  Topias",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Vimpelin Veto",
+    "to_club": "Alajärven Ankkuritpesis",
+    "leagues": "Miesten Ykköspesis, Miesten suomensarja",
     "lisatiedot": "",
     "details": ""
   }
