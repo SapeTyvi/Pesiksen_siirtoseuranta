@@ -37,9 +37,21 @@
   },
   {
     "table": 0,
+    "date": "1.12.2026",
+    "player": "Keski-Petäjä Miika",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Kannuksen Ura",
+    "to_club": "Kempeleen Kiri",
+    "leagues": "Miesten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
     "date": "30.11.2026",
     "player": "Kettunen Konsta",
-    "status": "Odottaa hyväksyntää",
+    "status": "Hyväksytty",
     "type": "Täyssiirto",
     "from_club": "Joensuun Maila",
     "to_club": "Kiteen Pallo -90",
@@ -55,6 +67,18 @@
     "type": "Täyssiirto",
     "from_club": "Alajärven Ankkuritpesis",
     "to_club": "Pattijoen Urheilijat, Raahe",
+    "leagues": "Miesten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "1.12.2026",
+    "player": "Koskela Eliel",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Kannuksen Ura",
+    "to_club": "Kempeleen Kiri",
     "leagues": "Miesten Superpesis",
     "lisatiedot": "",
     "details": ""
@@ -92,6 +116,18 @@
     "from_club": "Kannuksen Ura",
     "to_club": "Alajärven Ankkuritpesis",
     "leagues": "Miesten Ykköspesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "1.12.2026",
+    "player": "Määttä Onni",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Pattijoen Urheilijat, Raahe",
+    "to_club": "Kempeleen Kiri",
+    "leagues": "Miesten Superpesis",
     "lisatiedot": "",
     "details": ""
   },
@@ -199,6 +235,18 @@
     "type": "Täyssiirto",
     "from_club": "Puna-Mustat, Helsinki",
     "to_club": "Pattijoen Urheilijat, Raahe",
+    "leagues": "Miesten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "1.12.2026",
+    "player": "Vihriälä Lauri",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Vimpelin Veto",
+    "to_club": "Joensuun Maila",
     "leagues": "Miesten Superpesis",
     "lisatiedot": "",
     "details": ""
