@@ -1,6 +1,18 @@
 [
   {
     "table": 0,
+    "date": "7.12.2026",
+    "player": "Antila Minna",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Mailattaret, Vaasa",
+    "to_club": "Pöytyän Urheilijat Pesäpallo",
+    "leagues": "Naisten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
     "date": "30.11.2026",
     "player": "Eronkoski Venla",
     "status": "Hyväksytty",
@@ -20,6 +32,18 @@
     "from_club": "Ylivieskan Kuula",
     "to_club": "Sotkamon Jymy",
     "leagues": "Miesten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "7.12.2026",
+    "player": "Heikkilä Aada",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Roihu, Helsinki",
+    "to_club": "Pöytyän Urheilijat Pesäpallo",
+    "leagues": "Naisten Superpesis",
     "lisatiedot": "",
     "details": ""
   },
@@ -123,7 +147,7 @@
     "table": 0,
     "date": "4.12.2026",
     "player": "Lahti Saana",
-    "status": "Odottaa hyväksyntää",
+    "status": "Hyväksytty",
     "type": "Täyssiirto",
     "from_club": "Laitilan Jyske",
     "to_club": "Alajärven Ankkurit",
@@ -140,6 +164,18 @@
     "from_club": "Ulvilan Pesä-Veikot",
     "to_club": "Alajärven Ankkuritpesis",
     "leagues": "Miesten Ykköspesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "7.12.2026",
+    "player": "Lehti Nea",
+    "status": "Hyväksytty",
+    "type": "Täyssiirto",
+    "from_club": "Mynämäen Vesa",
+    "to_club": "Pöytyän Urheilijat Pesäpallo",
+    "leagues": "Naisten Superpesis",
     "lisatiedot": "",
     "details": ""
   },
@@ -219,7 +255,7 @@
     "table": 0,
     "date": "3.12.2026",
     "player": "Pesonen Miitri",
-    "status": "Odottaa hyväksyntää",
+    "status": "Hyväksytty",
     "type": "Täyssiirto",
     "from_club": "Hyvinkään Tahko",
     "to_club": "Sotkamon Jymy",
@@ -303,11 +339,23 @@
     "table": 0,
     "date": "4.12.2026",
     "player": "Rintala Mari",
-    "status": "Odottaa hyväksyntää",
+    "status": "Hyväksytty",
     "type": "Täyssiirto",
     "from_club": "Mailattaret, Vaasa",
     "to_club": "Alajärven Ankkurit",
     "leagues": "Naisten Ykköspesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "7.12.2026",
+    "player": "Ritola Julia",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Seinäjoen Maila-Jussit",
+    "to_club": "Pöytyän Urheilijat Pesäpallo",
+    "leagues": "Naisten Superpesis",
     "lisatiedot": "",
     "details": ""
   },
@@ -320,6 +368,18 @@
     "from_club": "Kempeleen Kiri",
     "to_club": "Hyvinkään Tahko",
     "leagues": "Miesten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "7.12.2026",
+    "player": "Salmela Ronja",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Jyväskylän Kirittäret",
+    "to_club": "Pöytyän Urheilijat Pesäpallo",
+    "leagues": "Naisten Superpesis",
     "lisatiedot": "",
     "details": ""
   },
