@@ -37,6 +37,18 @@
   },
   {
     "table": 0,
+    "date": "8.12.2026",
+    "player": "Hautala Nea",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Kajaanin Pallokerho",
+    "to_club": "Siilinjärven Pesis",
+    "leagues": "Naisten Ykköspesis, Tyttöjen Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
     "date": "7.12.2026",
     "player": "Heikkilä Aada",
     "status": "Odottaa hyväksyntää",
@@ -68,6 +80,18 @@
     "from_club": "Nurmon Jymy",
     "to_club": "Alajärven Ankkuritpesis",
     "leagues": "Miesten Ykköspesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "8.12.2026",
+    "player": "Karjanlahti Johanna",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Laitilan Jyske",
+    "to_club": "Siilinjärven Pesis",
+    "leagues": "Naisten Ykköspesis",
     "lisatiedot": "",
     "details": ""
   },
@@ -188,6 +212,18 @@
     "from_club": "Koskenkorvan Urheilijat",
     "to_club": "Hyvinkään Tahko",
     "leagues": "Miesten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "8.12.2026",
+    "player": "Lehtovuori Eevi",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Tyrnävän Tempaus",
+    "to_club": "Siilinjärven Pesis",
+    "leagues": "Naisten Ykköspesis",
     "lisatiedot": "",
     "details": ""
   },
@@ -380,6 +416,18 @@
     "from_club": "Jyväskylän Kirittäret",
     "to_club": "Pöytyän Urheilijat Pesäpallo",
     "leagues": "Naisten Superpesis",
+    "lisatiedot": "",
+    "details": ""
+  },
+  {
+    "table": 0,
+    "date": "8.12.2026",
+    "player": "Syrjälä Emma",
+    "status": "Odottaa hyväksyntää",
+    "type": "Täyssiirto",
+    "from_club": "Mailattaret, Vaasa",
+    "to_club": "Siilinjärven Pesis",
+    "leagues": "Naisten Ykköspesis",
     "lisatiedot": "",
     "details": ""
   },
